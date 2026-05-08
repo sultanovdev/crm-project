@@ -1,0 +1,5 @@
+com/company/crm/service/impl/EmployeeServiceImplTest.class
+com/company/crm/service/impl/StatsServiceImplTest.class
+com/company/crm/service/impl/CustomerServiceImplTest.class
+com/company/crm/service/impl/AdvertisementServiceImplTest.class
+com/company/crm/security/JwtServiceTest.class

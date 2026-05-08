@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: company-crm
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/crm_mohirdev}
+    username: ${DB_USERNAME:sultan}
+    password: ${DB_PASSWORD:root123}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+server:
+  port: ${SERVER_PORT:8080}
+
+jwt:
+  secret: ${JWT_SECRET:company-crm-demo-secret-key-company-crm-demo-secret-key}
+  expiration-ms: ${JWT_EXPIRATION_MS:86400000}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
